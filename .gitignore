@@ -1,0 +1,13 @@
+# Raw scans, unscrubbed exports, anything with real addresses or secrets
+private/
+
+# MikroTik binary backups contain credentials - never commit
+*.backup
+
+# Unscrubbed exports: name them *.raw.rsc and they stay local
+*.raw.rsc
+
+# Editor / OS clutter
+.DS_Store
+*.swp
+.vscode/

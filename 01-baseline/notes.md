@@ -1,0 +1,45 @@
+# Notes: Project 1, Map what you have
+
+**Goal:** document the network exactly as it is today, before the hEX S changes anything.
+**Objectives:** 1.1 OSI, 1.2 appliances, 1.5 media, 1.6 topologies, 2.4 physical installs, 3.1 documentation
+
+Each checkbox below is about one 20-minute session.
+
+- [ ] **Discover:** run `./scripts/discover.sh` from a wired machine. Fill in "Addressing" below.
+- [ ] **AT&T gateway:** log in to its admin page and record its LAN subnet, its DHCP range, and whether anything (IP passthrough, DMZ) points at the Deco.
+- [ ] **Deco:** in the Deco app, note the mode (router or AP), its subnet, and the client list. Fill in the inventory.
+- [ ] **Physical layer:** what's plugged into what, the cable types, and the link speeds. Fill in "Physical."
+- [ ] **Diagram:** draw it (draw.io or Excalidraw) and save it to `diagrams/current.png`.
+- [ ] **OSI pass:** for each box in the diagram, note which layer it works at and why.
+- [ ] **Break it once:** point one client at a bogus DNS server (or something similar), troubleshoot it, and log the steps.
+- [ ] **Write-up:** copy `templates/WRITEUP.md` to `README.md` and fill it in from these notes.
+
+## Addressing
+
+| Segment | Subnet | Gateway | DHCP by | DNS |
+|---|---|---|---|---|
+| AT&T LAN |  |  |  |  |
+| Deco LAN |  |  |  |  |
+
+Double NAT? (Do the first hops in the scan show two private gateways?)
+
+## Device inventory
+
+Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
+
+| Device | Type | Wired / Wi-Fi | Connected to | IP | Notes |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
+
+## Physical
+
+| Link | Cable / media | Negotiated speed | Notes |
+|---|---|---|---|
+| Gateway → Deco main |  |  |  |
+
+## Session log
+
+### YYYY-MM-DD
+- 
+
+## Stopped here
