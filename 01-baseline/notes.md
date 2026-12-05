@@ -5,7 +5,7 @@
 
 Each checkbox below is about one 20-minute session.
 
-- [ ] **Discover:** run `./scripts/discover.sh` from a wired machine. Fill in "Addressing" below.
+- [X] **Discover:** run `./scripts/discover.sh` from a wired machine. Fill in "Addressing" below.
 - [ ] **AT&T gateway:** log in to its admin page and record its LAN subnet, its DHCP range, and whether anything (IP passthrough, DMZ) points at the Deco.
 - [ ] **Deco:** in the Deco app, note the mode (router or AP), its subnet, and the client list. Fill in the inventory.
 - [ ] **Physical layer:** what's plugged into what, the cable types, and the link speeds. Fill in "Physical."
@@ -17,9 +17,9 @@ Each checkbox below is about one 20-minute session.
 ## Addressing
 
 | Segment | Subnet | Gateway | DHCP by | DNS |
-|---|---|---|---|---|
-| AT&T LAN |  |  |  |  |
-| Deco LAN |  |  |  |  |
+|---------|--------|---------|---------|-----|
+| AT&T LAN |       |         |         |     |
+| Deco LAN |       |         |         |     |
 
 Double NAT? (Do the first hops in the scan show two private gateways?)
 
@@ -28,8 +28,11 @@ Double NAT? (Do the first hops in the scan show two private gateways?)
 Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 
 | Device | Type | Wired / Wi-Fi | Connected to | IP | Notes |
-|---|---|---|---|---|---|
-|  |  |  |  |  |  |
+|---|---|---|---|---|---
+| TP-Link Systems | Deco node | Wired | Main Desktop | 192.168.68.1 |  
+| Amazon Technologies | Smart Stick | Wired | AV receiver | 192.168.68.52 | 
+| Alarm vendor | Security Panel | Wireless | Deco node 3 | 192.168.68.53 |
+| 
 
 ## Physical
 
