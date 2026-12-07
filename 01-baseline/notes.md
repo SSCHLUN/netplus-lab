@@ -6,8 +6,8 @@
 Each checkbox below is about one 20-minute session.
 
 - [X] **Discover:** run `./scripts/discover.sh` from a wired machine. Fill in "Addressing" below.
-- [ ] **AT&T gateway:** log in to its admin page and record its LAN subnet, its DHCP range, and whether anything (IP passthrough, DMZ) points at the Deco.
-- [ ] **Deco:** in the Deco app, note the mode (router or AP), its subnet, and the client list. Fill in the inventory.
+- [X] **AT&T gateway:** log in to its admin page and record its LAN subnet, its DHCP range, and whether anything (IP passthrough, DMZ) points at the Deco.
+- [X] **Deco:** in the Deco app, note the mode (router or AP), its subnet, and the client list. Fill in the inventory.
 - [ ] **Physical layer:** what's plugged into what, the cable types, and the link speeds. Fill in "Physical."
 - [ ] **Diagram:** draw it (draw.io or Excalidraw) and save it to `diagrams/current.png`.
 - [ ] **OSI pass:** for each box in the diagram, note which layer it works at and why.
@@ -82,7 +82,10 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Clearing up device inventory and making names generic to avoid giving someone a public map of my network.
 - Creating a ISSUES.md so I can work with Claude better and have more structure with my workflow prioritization.
 - Next: Complete all P2 Issues 
-- 
 
 
 ## Stopped here
+Stopped when we setup the ISSUES page and I completed the first task and validated with Claude that this matches the structure we agreed to. 
+
+## When I come back I will...
+Continue working on P2 issues and start the physical connection logging
