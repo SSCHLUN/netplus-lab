@@ -18,8 +18,8 @@ Each checkbox below is about one 20-minute session.
 
 | Segment | Subnet | Gateway | DHCP by | DNS |
 |---------|--------|---------|---------|-----|
-| AT&T LAN | 192.168.1.254 |  |  |  |
-| Deco LAN | 192.168.68.0/22 | 192.168.68.1 |  | 8.8.8.8 |
+| AT&T LAN | 192.168.1.0/244 | X | ATT Fiber Box | X |
+| Deco LAN | 192.168.68.0/22 | 192.168.68.1 | Deco XE75| 8.8.8.8 |
 
 Double NAT? (Do the first hops in the scan show two private gateways?)
 Yes the device is setup in double NAT
@@ -32,8 +32,8 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 |---|---|---|---|---|---
 | TP-Link Systems | Deco node | Wired | Main Desktop | 192.168.68.1 |  
 | Amazon Technologies | Smart Stick | Wired | AV receiver | 192.168.68.52 | 
-| Alarm vendor | Security Panel | Wireless | Deco node 3 | 192.168.68.53 
-| 
+| Alarm vendor | Security Panel | Wireless | Deco node 3 | 192.168.68.53 |
+|
 
 ## Physical
 
@@ -47,5 +47,9 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Identified a few devices on my network
 - Removed Wifi broadcasting from my att modemn/router
 - Learned about version management and the sort of underlying theory behind it.
+
+### 2026-12-06
+- Completed addressing table for clearer device relationship
+
 
 ## Stopped here
