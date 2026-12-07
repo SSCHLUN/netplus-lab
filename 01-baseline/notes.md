@@ -18,7 +18,7 @@ Each checkbox below is about one 20-minute session.
 
 | Segment | Subnet | Gateway | DHCP by | DNS |
 |---------|--------|---------|---------|-----|
-| AT&T LAN | 192.168.1.0/24 | X | ATT Fiber Box | X |
+| AT&T LAN | 192.168.1.0/24 | 192.168.1.254 | ATT Fiber Box | 8.8.8.8 |
 | Deco LAN | 192.168.68.0/22 | 192.168.68.1 | Deco XE75| 8.8.8.8 |
 
 Double NAT? (Do the first hops in the scan show two private gateways?)
@@ -80,6 +80,9 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Next: Take info from handwritten notes and move them over to the actual inventory list 
 - Completed: Device Inventory
 - Clearing up device inventory and making names generic to avoid giving someone a public map of my network.
+- Creating a ISSUES.md so I can work with Claude better and have more structure with my workflow prioritization.
+- Next: Complete all P2 Issues 
+- 
 
 
 ## Stopped here
