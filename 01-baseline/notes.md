@@ -18,7 +18,7 @@ Each checkbox below is about one 20-minute session.
 
 | Segment | Subnet | Gateway | DHCP by | DNS |
 |---------|--------|---------|---------|-----|
-| AT&T LAN | 192.168.1.0/244 | X | ATT Fiber Box | X |
+| AT&T LAN | 192.168.1.0/24 | X | ATT Fiber Box | X |
 | Deco LAN | 192.168.68.0/22 | 192.168.68.1 | Deco XE75| 8.8.8.8 |
 
 Double NAT? (Do the first hops in the scan show two private gateways?)
@@ -30,26 +30,26 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 
 | Device | Type | Wired / Wi-Fi | Connected to | IP | Notes |
 |---|---|---|---|---|---|
-| Main Mesh Node | Main Mesh Node | Wired | ATT Box as a Modemn | 192.168.68.1 |  
-| My Phone | Cell Phone | Wireless | Deco node 1 | 192.168.68.51 |
-| Camera NVR | IoT Camera Controller | Wired | Deco node 3 | 192.168.68.52 |
-| Theater Fire Stick | Streaming Device | Wireless | Deco node 1 | 192.168.68.53 |
-| Smart TV | Smart TV | Wireless | Deco node 3 | 192.168.68.54 |
-| Streaming box | Wireless | Deco node 1 | 192.168.68.55 |
-| Racchio | Smart Sprinkler | Wireless | Deco node 2 | 192.168.68.57 |
-| Alarm panel | Security Interface | Wireless | Deco node 3 | 192.168.68.58 |
-| Thermostat | Thermostat | Wireless | Deco node 3 | 192.168.68.59 |
-| Laptop 1 | Laptop | Wireless | Deco node 2 | 192.168.68.62 | 
-| Theater Projector | Projector | Wireless | Deco node 1 | 192.168.68.63 |
-| AV receiver | Theater Receiver | Wired | Deco node 1 | 192.168.68.64 |
-| Phone 2 | Cell Phone | Wireless | Deco node 1 | 192.168.68.65 |
-| Desktop 1 | Desktop | Wired | Deco node 3 | 192.168.68.66 |
-| Game console | Console | Wireless | Deco node 3 | 192.168.68.67 |
-| NAS | Network Attached Storage | Wired | Deco node 1 | 192.168.68.71 |
-| Home server | Server | Wired | Deco node 1 | 192.168.68.74 |
-| Deco node 2 | Mesh Node | Wireless | Deco node 1 | 192.168.71.249 |
-| Deco node 3 | Mesh Node | Wireless | Deco node 1 | 192.168.68.250 |
-| My PC | Desktop | Wired | Deco node 2 | 192.168.68.69 |
+| Deco node 1 (main) | Mesh router | Wired | AT&T gateway | 192.168.68.1 | Router mode, DHCP for .68.0/22 |
+| Phone 1 | Phone | Wi-Fi | Deco node 1 | 192.168.68.51 | |
+| Camera NVR | IoT / security | Wired | Deco node 3 | 192.168.68.52 | Security zone |
+| Streaming stick | Streaming | Wi-Fi | Deco node 1 | 192.168.68.53 | |
+| Smart TV | Streaming | Wi-Fi | Deco node 3 | 192.168.68.54 | |
+| Streaming box | Streaming | Wi-Fi | Deco node 1 | 192.168.68.55 | |
+| Sprinkler controller | IoT | Wi-Fi | Deco node 2 | 192.168.68.57 | Power-save, ~2.5s latency |
+| Alarm panel | IoT / security | Wi-Fi | Deco node 3 | 192.168.68.58 | Security zone |
+| Thermostat | IoT | Wi-Fi | Deco node 3 | 192.168.68.59 | |
+| Laptop 1 | Laptop | Wi-Fi | Deco node 2 | 192.168.68.62 | |
+| Projector | Streaming | Wi-Fi | Deco node 1 | 192.168.68.63 | |
+| AV receiver | Media | Wired | Deco node 1 | 192.168.68.64 | |
+| Phone 2 | Phone | Wi-Fi | Deco node 1 | 192.168.68.65 | |
+| Desktop 1 | Desktop | Wired | Deco node 3 | 192.168.68.66 | |
+| Game console | Console | Wi-Fi | Deco node 3 | 192.168.68.67 | |
+| My desktop | Desktop | Wired | Deco node 2 | 192.168.68.69 | Lab workstation |
+| NAS | Storage | Wired | Deco node 1 | 192.168.68.71 | |
+| Home server | Server | Wired | Deco node 1 | 192.168.68.74 | |
+| Deco node 3 | Mesh node | Wi-Fi backhaul | Deco node 1 | 192.168.68.250 | |
+| Deco node 2 | Mesh node | Wi-Fi backhaul | Deco node 1 | 192.168.71.249 | Valid in /22; confirm |
 
 
 
@@ -79,6 +79,7 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Notated devices on Deco app for clearer identification later down the line.
 - Next: Take info from handwritten notes and move them over to the actual inventory list 
 - Completed: Device Inventory
+- Clearing up device inventory and making names generic to avoid giving someone a public map of my network.
 
 
 ## Stopped here
