@@ -29,11 +29,29 @@ Yes the device is setup in double NAT
 Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 
 | Device | Type | Wired / Wi-Fi | Connected to | IP | Notes |
-|---|---|---|---|---|---
-| TP-Link Systems | Deco node | Wired | Main Desktop | 192.168.68.1 |  
-| Amazon Technologies | Smart Stick | Wired | AV receiver | 192.168.68.52 | 
-| Alarm vendor | Security Panel | Wireless | Deco node 3 | 192.168.68.53 |
-|
+|---|---|---|---|---|---|
+| Main Mesh Node | Main Mesh Node | Wired | ATT Box as a Modemn | 192.168.68.1 |  
+| My Phone | Cell Phone | Wireless | Deco node 1 | 192.168.68.51 |
+| Camera NVR | IoT Camera Controller | Wired | Deco node 3 | 192.168.68.52 |
+| Theater Fire Stick | Streaming Device | Wireless | Deco node 1 | 192.168.68.53 |
+| Smart TV | Smart TV | Wireless | Deco node 3 | 192.168.68.54 |
+| Streaming box | Wireless | Deco node 1 | 192.168.68.55 |
+| Racchio | Smart Sprinkler | Wireless | Deco node 2 | 192.168.68.57 |
+| Alarm panel | Security Interface | Wireless | Deco node 3 | 192.168.68.58 |
+| Thermostat | Thermostat | Wireless | Deco node 3 | 192.168.68.59 |
+| Laptop 1 | Laptop | Wireless | Deco node 2 | 192.168.68.62 | 
+| Theater Projector | Projector | Wireless | Deco node 1 | 192.168.68.63 |
+| AV receiver | Theater Receiver | Wired | Deco node 1 | 192.168.68.64 |
+| Phone 2 | Cell Phone | Wireless | Deco node 1 | 192.168.68.65 |
+| Desktop 1 | Desktop | Wired | Deco node 3 | 192.168.68.66 |
+| Game console | Console | Wireless | Deco node 3 | 192.168.68.67 |
+| NAS | Network Attached Storage | Wired | Deco node 1 | 192.168.68.71 |
+| Home server | Server | Wired | Deco node 1 | 192.168.68.74 |
+| Deco node 2 | Mesh Node | Wireless | Deco node 1 | 192.168.71.249 |
+| Deco node 3 | Mesh Node | Wireless | Deco node 1 | 192.168.68.250 |
+| My PC | Desktop | Wired | Deco node 2 | 192.168.68.69 |
+
+
 
 ## Physical
 
@@ -49,7 +67,18 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Learned about version management and the sort of underlying theory behind it.
 
 ### 2026-12-06
-- Completed addressing table for clearer device relationship
+- Unknown at .57: nmap vendor "Murata", high latency (2.5s)
+- Murata = Wi-Fi module maker, not the product. Fixed MAC (not randomized), so likely IoT
+- Deco app: client on Deco node 2, hostname "rachio-..." → Rachio sprinkler controller
+- Pattern: IoT hostnames often end with the last 3 bytes of the MAC. Useful for other unknowns
+- Project 3: Rachio = IoT VLAN, needs internet (cloud-controlled), never needs LAN access
+- Next: identify remaining unknowns using hostname/MAC pattern
+
+### 2026-12-07
+- Completed handwritten notes of all host found in nmap
+- Notated devices on Deco app for clearer identification later down the line.
+- Next: Take info from handwritten notes and move them over to the actual inventory list 
+- Completed: Device Inventory
 
 
 ## Stopped here
