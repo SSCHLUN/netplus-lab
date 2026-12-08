@@ -1,4 +1,7 @@
 # Net+ Through the Lab
+Sec+ certified, studying for Network+ and CCNA. This repo documents a segmented home network I'm building from scratch on a MikroTik hEX S, one Net+ objective at a time, as projects instead of a course. Each project folder has the config, a diagram, what broke, and how I fixed it.
+
+> Lab work and configs are my own. Write-ups are drafted with Claude from my working notes, then edited by me.
 
 Learning CompTIA Network+ (N10-009) by building and documenting a segmented home network on a MikroTik hEX S, instead of working through a course. Each project folder has the config, a diagram, what broke, and how I fixed it.
 

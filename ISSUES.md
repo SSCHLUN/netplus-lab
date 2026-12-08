@@ -4,9 +4,7 @@ Priority: **P1** = security or privacy, fix before the next push · **P2** = wro
 
 | Priority | Issue | Deliverable | Reason |
 |---|---|---|---|
-| P3 | README still scaffold text | Intro line + AI disclosure | First 10 seconds a recruiter spends on the repo |
 | P3 | Detailed inventory still in commit history | Squash + force push (optional) | Removes old family/security device details |
-| P3 | Parking lot empty | Add PR-workflow idea | Keeps new ideas parked instead of started |
 
 ## Done
 | Date | Issue | Commit |
@@ -17,4 +15,5 @@ Priority: **P1** = security or privacy, fix before the next push · **P2** = wro
 | 2026-12-07 | ATT Adressing complete | `106fd44` |
 | 2026-12-08 | Addressed removing att broadcasting | `5291319` |
 | 2026-12-08 | Updated discover.sh for user file permissions | `27d92d4` |
+| 2026-12-08 | Updated README with AI disclosure | |
 
