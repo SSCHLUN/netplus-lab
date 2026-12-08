@@ -57,13 +57,13 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 
 | Link | Cable / media | Negotiated speed | Notes |
 |---|---|---|---|
-| Gateway → Deco main |  |  |  |
+| Gateway → Deco main | Ethernet Cable |  |  |
 
 ## Session log
 ### 2026-12-05
 - Ran discover.sh
 - Identified a few devices on my network
-- Removed Wifi broadcasting from my att modemn/router
+- I didnt want overlapping SSIDs or unessecary access to the ATT modemn so I disabled all of its 2.4/5.0 GHz broadcasting.
 - Learned about version management and the sort of underlying theory behind it.
 
 ### 2026-12-06
