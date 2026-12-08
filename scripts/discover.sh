@@ -63,3 +63,8 @@ fi
 echo
 echo "Saved to: $out"
 echo "Copy what matters into 01-baseline/notes.md - leave MACs out of anything you commit."
+# If run with sudo, hand the output back to the real user
+if [ -n "${SUDO_USER:-}" ]; then
+  chown -R "$SUDO_USER": "$repo_root/private"
+  echo "Ownership of private/ returned to $SUDO_USER."
+fi
