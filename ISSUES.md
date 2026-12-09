@@ -15,5 +15,5 @@ Priority: **P1** = security or privacy, fix before the next push · **P2** = wro
 | 2026-12-07 | ATT Adressing complete | `106fd44` |
 | 2026-12-08 | Addressed removing att broadcasting | `5291319` |
 | 2026-12-08 | Updated discover.sh for user file permissions | `27d92d4` |
-| 2026-12-08 | Updated README with AI disclosure | |
+| 2026-12-08 | Updated README with AI disclosure | `44762fe` |
 

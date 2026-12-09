@@ -81,11 +81,20 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Completed: Device Inventory
 - Clearing up device inventory and making names generic to avoid giving someone a public map of my network.
 - Creating a ISSUES.md so I can work with Claude better and have more structure with my workflow prioritization.
-- Next: Complete all P2 Issues 
+- Next: Complete all P2 Issues
+
+### 2026-12-08
+- Cleaned up the repo and fixed some still water issues in P2.
+- Completed all P2 issues.
+- Updated some formatting through the documentation and used claude to validate over personal security.
+- Updated README so that people can like look around and see my methodology and not worry about acceptable AI use.
+
+### 2026-12-09
+-
 
 
 ## Stopped here
-Stopped when we setup the ISSUES page and I completed the first task and validated with Claude that this matches the structure we agreed to. 
+Stopped right before I removed any history of my actual home setup from git hub. 
 
 ## When I come back I will...
-Continue working on P2 issues and start the physical connection logging
+Work on removing any old commit history that reveals sensitive data.
