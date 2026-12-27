@@ -5,6 +5,7 @@ Priority: **P1** = security or privacy, fix before the next push · **P2** = wro
 | Priority | Issue | Deliverable | Reason |
 |---|---|---|---|
 | P2 | No automated pre-commit check for MACs or denylisted terms | Pre-commit hook reading `private/` denylist + MAC regex | Prevent accidental recon/privacy leaks before commit |
+| P2 | Device inventory IPs are stale (`.68.x` from Deco router mode) | Re-run `./scripts/discover.sh` and update `01-baseline/notes.md` to `192.168.1.0/24` | Network shifted to single NAT (AT&T routing, Deco in AP mode) |
 
 ## Done
 | Date | Issue | Commit |
