@@ -4,11 +4,12 @@ Priority: **P1** = security or privacy, fix before the next push · **P2** = wro
 
 | Priority | Issue | Deliverable | Reason |
 |---|---|---|---|
-| P3 | Detailed inventory still in commit history | Squash + force push (optional) | Removes old family/security device details |
+| P2 | No automated pre-commit check for MACs or denylisted terms | Pre-commit hook reading `private/` denylist + MAC regex | Prevent accidental recon/privacy leaks before commit |
 
 ## Done
 | Date | Issue | Commit |
 |---|---|---|
+| 2026-12-09 | Detailed inventory still in commit history (rewritten via `git filter-repo` & verified clean) | `bd0a86e` |
 | 2026-12-07 | Inventory exposed names and security models | `f1a69b0` |
 | 2026-12-07 | Invalid prefix `/244` on AT&T subnet | `f1a69b0` |
 | 2026-12-07 | Inventory incomplete (3 devices) | `d56278d` |

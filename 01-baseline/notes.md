@@ -90,11 +90,16 @@ Private IPs (192.168.x.x) are fine to commit. Keep MAC addresses out.
 - Updated README so that people can like look around and see my methodology and not worry about acceptable AI use.
 
 ### 2026-12-09
--
+- Backed up repo (`--mirror`), rewrote git history with `git filter-repo`, pushed clean history to recreated GitHub repo, and verified fresh clone had zero matches.
+- Updated `ISSUES.md` Done commit hashes to match rewritten history (`bd0a86e`).
+- Added `incidents/` directory and wrote first blameless postmortem (`947b044`).
 
+### 2026-12-27
+- Migrated workflow instructions and skills into `AGENTS.md` and `.agents/skills/` and updated AI disclosure in `README.md`.
+- Tightened `incidents/2026-12-08-inventory-exposure.md` with verified timestamps/details and added P2 pre-commit hook task to `ISSUES.md`.
 
 ## Stopped here
-Stopped right before I removed any history of my actual home setup from git hub. 
+Migrated workflow setup and wrapped up post-incident cleanup items.
 
 ## When I come back I will...
-Work on removing any old commit history that reveals sensitive data.
+Document physical connections, cable types, and negotiated link speeds for Project 1 (and build the P2 pre-commit secret/MAC hook).
