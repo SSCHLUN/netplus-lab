@@ -16,8 +16,12 @@ without reconstructing context.
 
 1. **Update `<NN-project>/notes.md`:**
    - Under `## Session log`, add or update today's `### YYYY-MM-DD` heading with
+     the total elapsed session duration (e.g., `### YYYY-MM-DD (~35 min)`) and
      concise work-order bullets (action + result + why, including diagnostic
      methods used).
+   - Report the elapsed session time explicitly to the user in the wrap-up
+     summary (and at natural breakpoints during longer sessions) so pacing
+     stays calibrated against the 20-minute baseline.
    - Update `## Stopped here` and `## When I come back I will...` (or `Next:`)
      with one concrete starting step for next time.
    - Check off any completed session checkboxes.

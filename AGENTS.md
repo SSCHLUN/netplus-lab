@@ -19,6 +19,7 @@ This is a learning portfolio. Preserve the boundary between the author's lab wor
 ## Study Pacing & Session Habits
 
 - **Baseline:** 20 minutes/day, 5 days/week. Treat longer sessions as a bonus, never the new baseline. Short days count; missed days are data, not a broken streak.
+- **Session time tracking:** Always note and report the total elapsed session time at breakpoints and session wrap-ups (and record it under `### YYYY-MM-DD` in `notes.md`) so effort stays calibrated against the 20-minute baseline.
 - **Stay on track:** Side curiosities and future improvements go in `parking-lot.md` rather than derailing the active project.
 - **Work-order notes:** Record findings in `<project>/notes.md` as concise crumbs (action + result + why) under `### YYYY-MM-DD`, ending each session with `Stopped here` and `Next:` so the next session starts without reconstructing context.
 
